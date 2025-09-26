@@ -1,0 +1,30 @@
+{
+  "name": "@byted/snippets",
+  "version": "0.2.8",
+  "description": "Production code fragment",
+  "main": "lib/index.js",
+  "bin": {
+    "snippets": "bin/init.js"
+  },
+  "scripts": {
+    "dev": "tsc -w",
+    "build": "tsc",
+    "start": "node start.js"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "author": "zhuxing.chen",
+  "dependencies": {
+    "commander": "^5.0.0",
+    "diff-json": "^2.0.0",
+    "fs-extra": "^7.0.1",
+    "node-fetch": "^2.4.1",
+    "prettier": "^1.17.1",
+    "typescript": "^3.5.3"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^8.0.0",
+    "@types/node-fetch": "^2.3.7",
+    "@types/prettier": "^1.16.4"
+  }
+}

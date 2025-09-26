@@ -1,0 +1,80 @@
+:global {
+  .w150 {
+    width: 150px !important;
+  }
+  .mb16 {
+    margin-bottom: 16px !important;
+  }
+  .mr20 {
+    margin-right: 20px;
+  }
+  .mb0 {
+    margin-bottom: 0 !important;
+  }
+  .ant-layout-header {
+    color: #fff !important;
+  }
+  .ant-table {
+    padding: 8px 0 24px 0 !important;
+  }
+  .ant-table-title {
+    padding: 16px 0 !important;
+  }
+  .ant-menu-item {
+    padding-left: 10px !important;
+  }
+  // 自定义侧边栏样式
+  .custom-sidebar {
+    .ant-menu-item {
+      color: #b0bec5 !important;
+      // transition: all 0.3s ease !important;
+
+      &:hover {
+        color: #e3f2fd !important;
+        background-color: rgba(255, 255, 255, 0.08) !important;
+        // transform: translateX(4px);
+      }
+
+      &.ant-menu-item-selected {
+        color: #1890ff !important;
+        background-color: rgba(24, 144, 255, 0.1) !important;
+        border-right: 3px solid #1890ff !important;
+      }
+    }
+
+    .ant-menu-submenu-title {
+      color: #b0bec5 !important;
+      // transition: all 0.3s ease !important;
+
+      &:hover {
+        color: #e3f2fd !important;
+        background-color: rgba(255, 255, 255, 0.05) !important;
+      }
+    }
+
+    .ant-menu-submenu-selected,
+    .ant-menu-item-selected a,
+    .ant-menu-item-selected a:hover,
+    .ant-menu-light .ant-menu-submenu-title:hover,
+    .ant-menu-item a:hover {
+      color: rgb(24, 144, 255) !important;
+    }
+    .ant-menu-inline .ant-menu-item::after {
+      border-right: 4px solid rgb(24, 144, 255) !important;
+    }
+
+    .ant-pro-query-filter-collapse-button {
+      display: none !important;
+    }
+
+    // 优化菜单整体样式
+    .ant-menu {
+      background-color: transparent !important;
+    }
+
+    // 添加菜单项之间的分隔线
+    .ant-menu-item:not(:last-child) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+  }
+}

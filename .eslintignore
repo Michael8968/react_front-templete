@@ -1,0 +1,8 @@
+node_modules/
+dist/
+test/
+build/
+public/
+config/
+scripts/
+src/view/teach-manage/school-calendar/calendar-chinese.js

@@ -1,0 +1,17 @@
+{
+  "name": "stylelint-config",
+  "version": "1.0.0",
+  "description": "stylelint config",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "stylelint-config-standard": "^20.0.0"
+  },
+  "peerDependencies": {
+    "stylelint": "^13.7.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,18 @@
+---
+description: |
+  全局规则，适用于本项目 (React + TypeScript + Ant Design 管理后台)。
+globs: 
+  - "src/**/*.ts"
+  - "src/**/*.tsx"
+alwaysApply: true
+---
+
+rules:
+  - "本项目基于 React + TypeScript 开发，所有组件必须用函数式组件 + hooks。"
+  - "UI 统一使用 Ant Design 组件库，避免重复造轮子。"
+  - "所有接口请求必须通过 src/api/index.ts 封装的方法。"
+  - "全局状态管理优先使用 Zustand（若已有配置）。"
+  - "组件命名用 PascalCase，文件名用 kebab-case。"
+  - "表单统一使用 Antd Form，结合 yup/zod 做表单校验。"
+  - "表格统一使用 Antd Table，分页、搜索、导出功能遵循项目规范。"
+  - "所有样式使用 CSS-in-JS 或 CSS Modules。"

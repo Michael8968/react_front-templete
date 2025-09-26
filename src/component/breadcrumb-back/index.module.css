@@ -1,0 +1,86 @@
+.headerBar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.backBtn {
+  padding: 0;
+  height: auto;
+  font-size: 14px;
+  color: #666;
+}
+
+.backBtn:hover {
+  color: #1890ff;
+}
+
+.titleInfo {
+  flex: 1;
+}
+
+/* 修改courseTitle类的样式 */
+.courseTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 800px; /* 将max-width从fit-content改为100px */
+}
+
+/* 其他样式保持不变 */
+.editContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.editInput {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.editActions {
+  display: flex;
+  gap: 4px;
+}
+
+.editBtn {
+  padding: 4px;
+  height: 24px;
+  width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.editBtn:hover {
+  background-color: #f0f0f0;
+}
+
+.editIcon {
+  padding: 4px;
+  height: 32px;
+  width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+.editIcon:hover {
+  color: #1890ff;
+  background-color: #f0f0f0;
+}
+
+.right {
+  position: absolute;
+  right: 24px;
+  top: 6px;
+}

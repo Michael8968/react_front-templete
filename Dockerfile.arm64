@@ -1,0 +1,10 @@
+FROM docker-hub.f123.pub/base-arm/twy-nginx:v2
+RUN useradd -r nginx
+COPY default.conf /etc/nginx/conf.d/
+COPY ./dist /usr/share/nginx/html
+RUN cp /usr/share/nginx/html/index.html /usr/share/nginx/html/dpr-fake
+RUN chmod 777 /usr/share/nginx/html/dpr-fake
+
+EXPOSE 80
+
+CMD ["sh", "-c", "nginx -g 'daemon off;' & tail -f /dev/null"]

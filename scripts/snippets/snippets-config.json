@@ -1,0 +1,11 @@
+{
+  "origins": [
+    {
+      "originUrl": "http://sun1-api.f123.pub/swagger?format=openapi",
+      "name": "sun"
+    }
+  ],
+  "outDir": "../../src/service",
+  "typingDir": "../../src",
+  "servicesHeader": "import service from 'base';"
+}
